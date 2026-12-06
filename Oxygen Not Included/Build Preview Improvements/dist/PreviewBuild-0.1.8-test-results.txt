@@ -1,0 +1,38 @@
+Preview Build Improvements v0.1.8
+离线构建与打包验证 / Offline build and package verification
+日期 / Date  2026-12-06
+游戏构建 / Game build  U60-766087-V (Windows)
+
+从 Git 目录重新编译成功。
+Rebuilt successfully from this Git repository's working tree.
+
+verify.ps1
+Path and axis checks passed: 139231
+Construction template connection-tag checks passed.
+Neighbor boundary checks passed.
+All 11 Harmony targets, hook signatures and private game bindings resolved.
+
+使用游戏自带的 Mono 对 Steam 发布 DLL 验证补丁注册。
+Checked Harmony patch registration for the Steam release DLL with the game's Mono runtime.
+BuildTool.OnActivateTool
+BuildTool.OnLeftClickDown
+BuildTool.OnLeftClickUp
+BuildTool.OnDeactivateTool
+DragTool.OnFocus
+DragTool.CancelDragging
+BuildTool.UpdateVis
+BuildTool.TryBuild
+BuildTool.PostProcessBuild
+BlockTileRenderer.GetConnectionBits
+BlockTileRenderer.GetDecorConnectionBits
+
+ZIP 文件已逐项核对 SHA-256。
+Each ZIP entry was verified against its source using SHA-256.
+Verified every entry of PreviewBuild-0.1.8.zip (4 files)
+Verified every entry of PreviewBuild-0.1.8-installer.zip (5 files)
+Verified every entry of PreviewBuild-0.1.8-source.zip (15 files)
+
+Windows 安装器随包提供。本次校验了包内文件和安装布局，安装脚本未在现有游戏目录执行。
+The Windows installer was packaged and its layout verified. It was not run against the existing game installation.
+
+Steam release DLL SHA-256  DB19251EB60AC7528ED7B58FD13DA38AF212F97D5DF4971ADD4D25452B99F114
